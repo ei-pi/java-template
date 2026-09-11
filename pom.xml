@@ -11,6 +11,11 @@
     <properties>
         <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+
+        <!-- versions -->
+        <jetbrains.annotations.version>26.1.0</jetbrains.annotations.version>
+        <junit.version>6.1.3</junit.version>
+        <mockito.version>5.23.0</mockito.version>
     </properties>
 
     <repositories>
@@ -28,21 +33,35 @@
         <dependency>
             <groupId>org.jetbrains</groupId>
             <artifactId>annotations</artifactId>
-            <version>26.0.2-1</version>
+            <version>${jetbrains.annotations.version}</version>
             <scope>compile</scope>
         </dependency>
 
         <dependency>
             <groupId>org.junit.jupiter</groupId>
             <artifactId>junit-jupiter</artifactId>
-            <version>6.0.1</version>
+            <version>${junit.version}</version>
+            <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>org.mockito</groupId>
+            <artifactId>mockito-core</artifactId>
+            <version>${mockito.version}</version>
+            <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>org.mockito</groupId>
+            <artifactId>mockito-junit-jupiter</artifactId>
+            <version>${mockito.version}</version>
             <scope>test</scope>
         </dependency>
     </dependencies>
 
     <packaging>jar</packaging>
     <build>
-        <finalName>java-project-template</finalName>
+        <finalName>Java-Project-Template</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
@@ -57,9 +76,9 @@
                             <mainClass>Main</mainClass>
                         </manifest>
                     </archive>
-                    <finalName>java-project-template</finalName>
+                    <finalName>Java-Project-Template</finalName>
                     <appendAssemblyId>false</appendAssemblyId>
-                    <outputDirectory>./target</outputDirectory>
+                    <outputDirectory>./out</outputDirectory>
                 </configuration>
                 <executions>
                     <execution>

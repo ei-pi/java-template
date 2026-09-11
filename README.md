@@ -1,6 +1,6 @@
 # Maven Java project template
 
-Personal project template for Java project using Maven, and JUnit 6 for testing. Launch configs for VSCode and IntelliJ are provided. The project is configured for Java 21 by default.
+Personal project template for Java project using Maven, and JUnit 6 for testing. Launch configs for VSCode and IntelliJ are provided. The project is configured for Java 21 by default. You will want to do a find-and-replace of the string `Java-Project-Template` with whatever name you choose for your project
 
 ## Project structure
 
@@ -57,5 +57,6 @@ Although probably obvious, the names for the launch configurations are:
 
 From `pom.xml`
 
-- `org.jetbrains.annotations`: 26.0.2-1
-- `org.junit.jupiter`: 6.0.1
+- `org.jetbrains.annotations`: 26.1.0
+- `org.junit.jupiter`: 6.1.3
+- `mockito`: 5.23.0

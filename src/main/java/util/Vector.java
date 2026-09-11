@@ -1,5 +1,7 @@
 package util;
 
+import java.util.Objects;
+
 import org.jetbrains.annotations.Contract;
 import org.jetbrains.annotations.NotNull;
 
@@ -200,5 +202,12 @@ public class Vector {
     public boolean equals(final Object obj) {
         return obj instanceof final Vector vector
             && this.x == vector.x && this.y == vector.y;
+    }
+
+    @Override
+    public int hashCode() {
+        int result = Double.hashCode(x);
+        result = 31 * result + Double.hashCode(y);
+        return result;
     }
 }

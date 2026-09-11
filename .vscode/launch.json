@@ -5,7 +5,7 @@
             "name": "Assertions ON",
             "request": "launch",
             "mainClass": "Main",
-            "projectName": "gloo",
+            "projectName": "Java-Project-Template",
             "shortenCommandLine": "jarmanifest",
             "vmArgs": "-ea"
         },
@@ -14,7 +14,7 @@
             "name": "Assertions OFF",
             "request": "launch",
             "mainClass": "Main",
-            "projectName": "gloo",
+            "projectName": "Java-Project-Template",
             "shortenCommandLine": "jarmanifest",
             "vmArgs": ""
         },
@@ -23,20 +23,20 @@
             "name": "Run JAR (assert ON)",
             "request": "launch",
             "mainClass": "Main",
-            "preLaunchTask": "java (buildArtifact): gloo sniffing",
+            "preLaunchTask": "java (buildArtifact): Java-Project-Template",
             "shortenCommandLine": "jarmanifest",
             "vmArgs": "-ea",
-            "args": "-jar \"out/gloo sniffing.jar\""
+            "args": "-jar \"out/Java-Project-Template.jar\""
         },
         {
             "type": "java",
             "name": "Run JAR (assert OFF)",
             "request": "launch",
             "mainClass": "Main",
-            "preLaunchTask": "java (buildArtifact): gloo sniffing",
+            "preLaunchTask": "java (buildArtifact): Java-Project-Template",
             "shortenCommandLine": "jarmanifest",
             "vmArgs": "",
-            "args": "-jar \"out/gloo sniffing.jar\""
+            "args": "-jar \"out/Java-Project-Template.jar\""
         },
     ]
 }
